@@ -32,6 +32,22 @@ My portfolio site, live on Vercel.
 
 HTML, CSS and JavaScript.
 
+### [nextgen-ux](https://github.com/Mr-LERIN/nextgen-ux)
+
+A static blog site covering DIY technology, how-to guides and next-generation UX insights, one HTML file per post.
+
+`STATIC SITE`
+
+HTML, CSS and JavaScript, no build step.
+
+### [nextgen-tech-website](https://github.com/Mr-LERIN/nextgen-tech-website)
+
+The multi-page NextGEN Technologies site: home, about, services and contact.
+
+`STATIC SITE`
+
+HTML, CSS and JavaScript, no build step.
+
 ### Ads-UP
 
 A creator discovery and collaboration marketplace. Brands discover creators by niche, city and fit. Creators get discovered. Campaigns cover briefs, collaboration and payments.
